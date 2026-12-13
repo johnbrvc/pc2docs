@@ -31,3 +31,15 @@
   }
 }
 
+.row-container {
+  display: flex;
+  align-items: center;        /* Centers items vertically */
+  justify-content: space-between; /* Pushes images to edges; use 'center' to keep them close */
+  gap: 20px;                  /* Adds space between images and text */
+}
+
+.center-text {
+  text-align: center;         /* Centers multi-line text inside its block */
+  flex: 1;                    /* Allows the text block to fill the middle space */
+}
+

@@ -3,16 +3,26 @@ title: Administrator's Guide
 parent: Guides
 nav_order: 1
 ---
-![csus_logo](./media/image1.png)![icpc-logo@1](./media/image2.png)
 
-<div align="center">
-<b>California State University, Sacramento's</b><br>
-<b>PC<sup>2</sup></b><br>
-<b>Version 9.11</b><br>
-<p>
-Contest Administrator's<br>
-Installation and Configuration Guide<br>
-<b>Last Update: December 13th, 2026</b>
+<div class="row-container">
+
+  <img src="./media/image2.png" width="12%" />
+
+  <div class="center-text"
+
+    <b>California State University, Sacramento's</b>
+    <b>PC<sup>2</sup></b><br>
+    <b>Version 9.11</b><br>
+    <p>
+    Contest Administrator's<br>
+    Installation and Configuration Guide<br>
+    <b>Last Update: December 13th, 2026</b>
+
+  </div>
+
+  <img src="./media/image1.png" width="12%" />
+  <br>
+
 </div>
 
 # PC<sup>2</sup> Administrator's Guide
