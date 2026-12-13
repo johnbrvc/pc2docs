@@ -1,0 +1,6 @@
+title: PC^2 V9.11 Documentation
+remote_theme: just-the-docs/just-the-docs
+
+plugins:
+  - jekyll-remote-theme
+
