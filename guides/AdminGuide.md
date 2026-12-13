@@ -3,6 +3,23 @@ title: Administrator's Guide
 parent: Guides
 nav_order: 1
 ---
+<div align="center">
+![csus_logo](./media/image1.png)![icpc-logo@1](./media/image2.png)
+
+**California State University, Sacramento's**
+
+**PC<sup>2</sup>**
+
+**Version 9.11**
+
+Contest Administrator's
+
+Installation and Configuration Guide
+
+**\<Last Update: December 11th, 2024\>**
+
+</div>
+
 # PC<sup>2</sup> Administrator's Guide
 
 -   [Introduction](#introduction)
@@ -132,22 +149,6 @@ nav_order: 1
 -   [Appendix T -- The *pc2tools* Toolsuite](#appendix-t-the-pc2tools-toolsuite)
 -   [Appendix U -- Running in a Sandbox](#appendix-u-running-in-a-sandbox)
 -   [Appendix V -- The Judgment Utilities Pane](#appendix-v-the-judgment-utilities-pane)
-
-**INTERNATIONAL COLLEGIATE PROGRAMMING CONTEST**
-
-![csus_logo](./media/image1.png)![icpc-logo@1](./media/image2.png)
-
-**California State University, Sacramento's**
-
-**PC<sup>2</sup>**
-
-**Version 9.10**
-
-Contest Administrator's
-
-Installation and Configuration Guide
-
-**\<Last Update: December 11th, 2024\>**
 
 # Introduction
 
