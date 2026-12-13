@@ -1,0 +1,33 @@
+.site-title {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem; // Space between the logo and the text
+
+  .site-logo {
+    width: 32px;  // Adjust width so the logo fits comfortably next to text
+    height: 32px; // Optional: keeps a square icon proportional
+    flex-shrink: 0;
+  }
+
+  &::after {
+    content: "PC^2 Documentation";
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: $body-heading-color;
+  }
+}
+
+// Pin the left navigation panel flush to the left edge on desktop screens
+@include mq(md) {
+  .side-bar {
+    width: $nav-width;
+    max-width: $nav-width;
+    left: 0;
+  }
+
+  .main {
+    margin-left: $nav-width;
+    max-width: none; // Optional: remove if you still want a max width on text lines
+  }
+}
+
